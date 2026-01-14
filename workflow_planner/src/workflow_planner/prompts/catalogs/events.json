@@ -1,0 +1,4 @@
+[
+  {"id": "user_signed_up", "label": "User Signed Up"},
+  {"id": "file_uploaded", "label": "File Uploaded"}
+]

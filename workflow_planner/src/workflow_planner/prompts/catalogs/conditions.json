@@ -1,0 +1,4 @@
+[
+  {"id": "has_email", "label": "Has Email"},
+  {"id": "is_active", "label": "Is Active"}
+]

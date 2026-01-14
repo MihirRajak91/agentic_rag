@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+.dist/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+*.log
+.uv/
+
+# RAG indexes
+/data/rag/index/

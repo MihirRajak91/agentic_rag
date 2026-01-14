@@ -1,0 +1,4 @@
+[
+  {"id": "on_create", "label": "On Create"},
+  {"id": "on_update", "label": "On Update"}
+]

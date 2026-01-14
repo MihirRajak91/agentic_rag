@@ -1,0 +1,3 @@
+- Prefer explicit steps.
+- Surface assumptions.
+- Keep outputs deterministic.
